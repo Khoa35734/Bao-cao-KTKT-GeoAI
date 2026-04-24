@@ -1,0 +1,41 @@
+\documentclass{article}
+
+% --- IMPORT PREAMBLE ---
+\input{preamble/packages}
+\input{preamble/acronyms}
+
+\begin{document}
+
+% --- TITLEPAGE ---
+\input{preamble/titlepage}
+\input{content/LoiMoDau}
+\input{content/PhanCongNhiemVu.tex}
+\tableofcontents
+
+\clearpage
+\listoffigures
+
+\clearpage
+\listoftables
+
+%\clearpage
+\printglossary[type=\acronymtype, title={DANH MỤC TỪ VIẾT TẮT}, style=banghienthi]
+
+\clearpage
+
+
+
+\input{content/C1_GioiThieuDeTai.tex}
+\input{content/C2_GiaiPhap.tex}
+\input{content/C3_KetQua.tex}
+\input{content/C4_KetLuanHuongPT.tex}
+\clearpage
+
+% phantomsection giúp hyperlink bấm vào đúng vị trí hơn
+\phantomsection 
+\addcontentsline{toc}{section}{TÀI LIỆU THAM KHẢO}
+\nocite{*} 
+\bibliographystyle{ieeetr}
+\bibliography{references/TLTK}
+
+\end{document}
