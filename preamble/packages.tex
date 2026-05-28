@@ -5,6 +5,8 @@
 \usepackage[T5]{fontenc}
 \usepackage{chngcntr}
 \usepackage{longtable}
+\usepackage{xltabular}
+\usepackage{makecell}
 \usepackage[fontsize=13pt]{scrextend}
 \usepackage[paperwidth=21cm,paperheight=29.7cm, right=2cm, left=3cm, top=2cm, bottom=2.5cm]{geometry}
 \usepackage{graphicx}
@@ -26,10 +28,14 @@
 \usepackage{array}
 \usepackage{fontawesome5}
 \usepackage[acronym, nonumberlist]{glossaries}
-
+\usepackage{amssymb}
+\usetikzlibrary{positioning, arrows.meta}
+\usetikzlibrary{calc,positioning,shapes.multipart}
+\usetikzlibrary{arrows.meta, shapes.geometric, shadows}
+\usepackage{adjustbox}
 % --- CẤU HÌNH TIKZ LIBRARIES ---
-\usetikzlibrary{arrows,shadows,positioning, shapes.geometric, calc, shapes.multipart}
-
+\usetikzlibrary{arrows,shadows,positioning, shapes.geometric, calc, shapes.multipart, arrows.meta}
+\usetikzlibrary{shapes.geometric, arrows.meta, positioning, calc}
 % --- ĐỊNH NGHĨA MÀU SẮC ---
 \definecolor{layerGreen}{HTML}{98FB98}    % Xanh lá nhạt
 \definecolor{layerLight}{HTML}{E0FFE0}    % Xanh rất nhạt
@@ -168,16 +174,16 @@
 % --- HEADER & FOOTER (PBL4) ---
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{PBL5: DỰ ÁN KĨ THUẬT MÁY TÍNH}
-\fancyfoot[L]{P. M. Khoa, P. C. T. Anh, V. M. Hiếu, V. T. H. Anh}
+\fancyhead[L]{BÁO CÁO KINH TẾ KĨ THUÂT}
+\fancyfoot[L]{Phạm Minh Khoa, Nguyễn Chí Bảo, Ngô Hồ Minh Hưng}
 \fancyfoot[C]{}
 \fancyfoot[R]{Trang \thepage}
 \renewcommand{\headrulewidth}{1.5pt}
 \renewcommand{\footrulewidth}{1.5pt}
 
 \fancypagestyle{plain}{
-\fancyhead[L]{PBL5: DỰ ÁN KĨ THUẬT MÁY TÍNH}
-\fancyfoot[L]{P. M. Khoa, P. C. T. Anh, V. M. Hiếu, V. T. H. Anh}
+\fancyhead[L]{BÁO CÁO KINH TẾ KĨ THUÂT}
+\fancyfoot[L]{Phạm Minh Khoa, Nguyễn Chí Bảo, Ngô Hồ Minh Hưng}
 \fancyfoot[C]{}
 \fancyfoot[R]{Trang \thepage}
 \renewcommand{\headrulewidth}{1.5pt}

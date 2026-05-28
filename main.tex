@@ -2,14 +2,19 @@
 
 % --- IMPORT PREAMBLE ---
 \input{preamble/packages}
-\input{preamble/acronyms}
+
+% XÓA DÒNG NÀY: \input{preamble/acronyms} (Vì đã dùng loadglsentries ở dưới)
+
+% THÊM DÒNG NÀY: Bắt buộc phải có để LaTeX thu thập dữ liệu viết tắt
+\makeglossaries 
+
+% load glossary entries must be in the preamble
+\loadglsentries{preamble/acronyms}
 
 \begin{document}
 
 % --- TITLEPAGE ---
 \input{preamble/titlepage}
-\input{content/LoiMoDau}
-\input{content/PhanCongNhiemVu.tex}
 \tableofcontents
 
 \clearpage
@@ -18,24 +23,26 @@
 \clearpage
 \listoftables
 
-%\clearpage
-\printglossary[type=\acronymtype, title={DANH MỤC TỪ VIẾT TẮT}, style=banghienthi]
-
 \clearpage
+% THÊM DÒNG NÀY: Ép hiển thị tất cả từ viết tắt có trong file acronyms.tex để test
 
-
+% LỜI KHUYÊN: Tạm thời xóa tham số "style=banghienthi" để test xem danh mục có hiện ra dạng mặc định không. 
+% Nếu nó hiện ra, nghĩa là bạn đang bị lỗi ở cái style tùy chỉnh kia.
+\printglossary[type=\acronymtype, title={\centering DANH MỤC TỪ VIẾT TẮT}, style=banghienthi]
+\clearpage
 
 \input{content/C1_GioiThieuDeTai.tex}
 \input{content/C2_GiaiPhap.tex}
 \input{content/C3_KetQua.tex}
 \input{content/C4_KetLuanHuongPT.tex}
+\input{content/C5.tex}
 \clearpage
 
 % phantomsection giúp hyperlink bấm vào đúng vị trí hơn
-\phantomsection 
-\addcontentsline{toc}{section}{TÀI LIỆU THAM KHẢO}
-\nocite{*} 
-\bibliographystyle{ieeetr}
-\bibliography{references/TLTK}
+% \phantomsection 
+% \addcontentsline{toc}{section}{TÀI LIỆU THAM KHẢO}
+% \nocite{*} 
+% \bibliographystyle{ieeetr}
+% \bibliography{references/TLTK}
 
 \end{document}
